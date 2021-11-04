@@ -9,6 +9,7 @@ Payment providers included:
 - [PayWay](https://www.payway.com.au/)
 - [Zip](https://zip.co/)
 - Instore
+- Pay on Delivery (Rembours)
 
 #### Paypal (Payments)
 

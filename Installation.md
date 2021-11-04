@@ -1,4 +1,4 @@
-> Note: Node.js version 10.x or greater is needed.
+> Note: Node.js version 14.x or greater is needed.
 
 1. Create a folder to hold your installation: `mkdir expressCart`
 2. FTP/Copy the contents of the zip to your newly created folder
@@ -30,6 +30,6 @@ The easiest way to get up and running is using Docker. Once the Docker CLI is in
 
 ### Deploy on Heroku
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/mrvautin/expressCart)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/meiremans/expressCart)
 
 > Note: When deploying to Heroku you will need to configure your external MongoDB either on your own server or a hosted service on mLab, AWS etc.
